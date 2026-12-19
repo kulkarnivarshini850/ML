@@ -28,4 +28,4 @@ accuracy = accuracy_score(y_test, y_pred)
 print("Accuracy: {:.2f}%".format(accuracy * 100))
 # evaluate the model
 print("Confusion Matrix:\n", confusion_matrix(y_test, y_pred))
-print("\nClassification Report:\n", classification_
+print("\nClassification Report:\n", classification_report(y_test, y_pred))
